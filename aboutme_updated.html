@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f9;
+            color: #333333;
+            line-height: 1.6;
+        }
+        header{
+            background-color: #1e293b;
+            color: #ffffff;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        header h1{
+            font-size: 36px;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+        header p{
+            font-size: 18px;
+            opacity: 0.8;
+        }
+        nav{
+            background-color: #334155;
+            text-align: center;
+            padding: 10px 0;
+        }
+        nav a{
+            display: inline-block;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: 600;
+            transform: background 0.3s;
+        }
+        nav a:hover{
+            background-color: #475569;
+            border-radius: 4px;
+        }
+        main{
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        section{
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        section h2{
+            color: #1e293b;
+            border-bottom: 2px solide #e2e8f0;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        ol{
+            padding-left: 20px;
+        }
+        ol li{
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th,td{
+            border: 1px solid #cbd5e1;
+            padding: 12px;
+            text-align: left;
+        }
+        th{
+            background-color: #f1f5f9;
+            color: #1e293b;
+        }
+        input[type="text"]{
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    font-family: inherit;
+        }
+input[type="text"]:focus {
+    border-color: #3b82f6;
+    outline: none;
+}
+input[type="submit"] {
+    background-color: #3b82f6; 
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+input[type="submit"]:hover {
+    background-color: #2563eb; 
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1e293b;
+    color: #ffffff;
+    font-size: 14px;
+    margin-top: 40px;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Saleha Shahid</h1>
+        <p>Welcome to my profile page.</p>
+    </header>
+    <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+</nav>
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <article>
+                <p>Hello! My name is Saleha Shahid.I'm BSCS(Bachelor of Science in Computer Science) student. I completed my Intermediate in ICS with Physics. </p>
+            </article>
+        </section>
+        <section id="skills">
+            <h2>Skills</h2>
+            <p>Following are my technical skills:</p>
+            <ol type="I">
+                <li>HTML</li>
+                <li>Graphic Designing</li>
+                <li>VS Code Setup</li>
+            </ol>
+        </section>
+        <section id="education">
+            <h2>Education</h2>
+            <p>My qualification details are given below:</p>
+            <table>
+                <tr>
+                    <th>Degree</th>
+                    <th>Semester</th>
+                </tr>
+                <tr>
+                    <td>BSCS</td>
+                    <td>6th semester</td>
+                </tr>
+            </table>
+        </section>     
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Fill this form to reach out to me:</p>
+            <form>
+                <p>
+                <label for="name">Name:</label><br>
+                <input id="name" type="text" required>
+                </p>
+                <p>
+                <label for="email">Email:</label><br>
+                <input id="email" type="text" required>
+                </p>
+                <p>
+                <input type="submit" value="Submit">
+                </p>
+            </form>
+        </section>  
+    </main>
+    <footer>
+        <p>&copy; 2026 Saleha Shahid. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
